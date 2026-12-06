@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 36px 16px;
+  font-family: "Segoe UI", sans-serif;
+  background: #f1f5f9;
+  color: #334155;
+}
+.form-lien-he {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+}
+.form-head {
+  background: #0f766e;
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+.form-head h1 { margin: 0 0 6px; font-size: 24px; }
+.form-head p { margin: 0; font-size: 14px; opacity: 0.9; }
+.form-body {
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.luoi-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 13.5px;
+  color: #334155;
+  margin-bottom: 5px;
+}
+input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14.5px;
+}
+.dong-y {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+  cursor: pointer;
+}
+.nhom-nut { display: flex; gap: 10px; }
+button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+button[type="submit"] { background: #0f766e; color: #FFFFFF; }
+button[type="reset"] { background: #e2e8f0; color: #334155; }
+@media (max-width: 600px) {
+  .luoi-2-cot { grid-template-columns: 1fr; }
+}
