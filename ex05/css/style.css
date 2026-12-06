@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: "Segoe UI", sans-serif;
+  color: #1e293b;
+  background: #ffffff;
+}
+.khung {
+  max-width: 780px;
+  margin: 0 auto;
+}
+h1 {
+  color: #C2185B;
+  text-align: center;
+  margin: 0 0 24px;
+}
+.bo-cuc-2-cot {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+.cot-trai {
+  width: 210px;
+  height: 270px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.ten-muc {
+  display: inline-block;
+  background: #FFC0CB;
+  font-weight: bold;
+  padding: 3px 10px;
+  margin-bottom: 8px;
+}
+.ds-vuong { list-style: square; padding-left: 22px; margin: 0 0 18px; line-height: 1.75; }
+.ds-tron { list-style: circle; padding-left: 22px; margin: 0 0 22px; line-height: 1.75; }
+.ban-quyen {
+  text-align: right;
+}
+.ban-quyen a {
+  color: #0000EE;
+  text-decoration: underline;
+}
+@media (max-width: 600px) {
+  .bo-cuc-2-cot { flex-direction: column; align-items: center; }
+}
+.cot-trai img { width: 100%; height: 100%; object-fit: cover; display: block; }
