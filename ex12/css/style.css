@@ -1,0 +1,97 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 36px 16px;
+  font-family: "Segoe UI", sans-serif;
+  background: url("../images/bg-pattern.png") repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.khung-lich {
+  width: 100%;
+  max-width: 520px;
+  background: #FFFFFF;
+  border: 1px solid #ccc;
+  border-radius: 14px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+.o-lich {
+  padding: 12px 0 18px;
+}
+.nam {
+  color: #C62828;
+  font-size: 15px;
+  font-weight: 600;
+}
+.thang {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+.ngay {
+  color: #C62828;
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 6px 0;
+}
+.thu {
+  color: #1565C0;
+  font-size: 18px;
+  font-weight: 600;
+}
+.loi-chao {
+  color: #C62828;
+  font-style: italic;
+  font-size: 18px;
+  margin: 4px 0 20px;
+}
+.form-nhap {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 12px;
+  align-items: end;
+  border: 1.5px solid #1565C0;
+  border-radius: 10px;
+  padding: 14px;
+  background: #f8fafc;
+}
+.truong {
+  text-align: center;
+}
+.truong label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+.truong input {
+  width: 100%;
+  padding: 7px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 14px;
+}
+#btn-print {
+  padding: 10px 16px;
+  background: #475569;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#btn-print:hover {
+  background: #1565C0;
+}
+@media (max-width: 520px) {
+  .form-nhap { grid-template-columns: 1fr 1fr; }
+  #btn-print { grid-column: span 2; }
+}

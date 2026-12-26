@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 17 — Kiểm tra biểu mẫu bằng JavaScript</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="form-card">
+    <header>
+      <h1>Đăng ký tài khoản</h1>
+      <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+    </header>
+    <form id="reg-form" novalidate>
+      <div class="field">
+        <label for="fullname">Họ và tên</label>
+        <input id="fullname" type="text" placeholder="Nhập họ và tên">
+        <small class="msg"></small>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="example@tlu.edu.vn">
+        <small class="msg"></small>
+      </div>
+      <div class="field">
+        <label for="password">Mật khẩu</label>
+        <input id="password" type="password" placeholder="Ít nhất 6 ký tự">
+        <small class="msg"></small>
+      </div>
+      <div class="field">
+        <label for="confirm">Xác nhận mật khẩu</label>
+        <input id="confirm" type="password" placeholder="Nhập lại mật khẩu">
+        <small class="msg"></small>
+      </div>
+      <button type="submit" class="btn-submit">Đăng ký</button>
+    </form>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

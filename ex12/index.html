@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 12 — In lịch</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-lich">
+    <section class="o-lich" aria-live="polite">
+      <div id="cal-year" class="nam">2026</div>
+      <div id="cal-month" class="thang">Tháng 12</div>
+      <div id="cal-day" class="ngay">24</div>
+      <div id="cal-weekday" class="thu">Thứ năm</div>
+    </section>
+
+    <p id="cal-greeting" class="loi-chao">Chào buổi sáng!</p>
+
+    <form id="cal-form" class="form-nhap">
+      <div class="truong">
+        <label for="inp-day">Ngày</label>
+        <input id="inp-day" type="number" min="1" max="31" value="24" required>
+      </div>
+      <div class="truong">
+        <label for="inp-month">Tháng</label>
+        <input id="inp-month" type="number" min="1" max="12" value="12" required>
+      </div>
+      <div class="truong">
+        <label for="inp-year">Năm</label>
+        <input id="inp-year" type="number" min="1900" max="2100" value="2026" required>
+      </div>
+      <button type="submit" id="btn-print">In<br>lịch</button>
+    </form>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

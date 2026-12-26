@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 16 — Danh sách việc cần làm (JavaScript)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="todo-card">
+    <header class="todo-head">
+      <h1>Danh sách việc cần làm</h1>
+      <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+    </header>
+    <div class="todo-body">
+      <form id="todo-form" class="todo-form">
+        <input id="todo-input" type="text" placeholder="Nhập công việc mới..." value="Hoàn thành bài tập Lập trình Web">
+        <button type="submit">Thêm</button>
+      </form>
+      <ul id="todo-list" class="todo-list">
+        <li class="done"><label><input type="checkbox" checked><span>Đọc chương HTML5 cơ bản</span></label><button type="button" class="btn-del">Xoá</button></li>
+        <li><label><input type="checkbox"><span>Làm bài tập CSS Grid</span></label><button type="button" class="btn-del">Xoá</button></li>
+        <li><label><input type="checkbox"><span>Quay video OBS nộp bài</span></label><button type="button" class="btn-del">Xoá</button></li>
+      </ul>
+      <p id="todo-count" class="todo-count">Còn 2 việc chưa hoàn thành</p>
+    </div>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

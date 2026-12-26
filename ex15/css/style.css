@@ -1,0 +1,61 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 16px;
+  font-family: "Segoe UI", sans-serif;
+  background: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.may-tinh {
+  width: 100%;
+  max-width: 360px;
+  background: #111827;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+.man-hinh {
+  background: #022c22;
+  color: #4ade80;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: right;
+  margin-bottom: 16px;
+  min-height: 92px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.phep-tinh {
+  font-size: 16px;
+  opacity: 0.85;
+  word-break: break-all;
+}
+.ket-qua {
+  font-size: 36px;
+  font-weight: 700;
+  word-break: break-all;
+}
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+button {
+  height: 54px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+button:hover { opacity: 0.9; }
+.btn-num { background: #25313f; color: #e5e7eb; }
+.btn-op { background: #0d6efd; color: #FFFFFF; }
+.btn-c { background: #dc2626; color: #FFFFFF; }
+.btn-eq { background: #16a34a; color: #FFFFFF; }
+.span-2 { grid-column: span 2; }
