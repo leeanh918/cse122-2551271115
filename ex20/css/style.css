@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #111619;
+  color: #f3f4f6;
+}
+.stage {
+  max-width: 780px;
+  width: 100%;
+  text-align: center;
+}
+.photo-card {
+  display: inline-block;
+  padding: 24px 36px;
+  background: #1c2226;
+  border-radius: 12px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  margin-bottom: 22px;
+}
+.photo-card img {
+  display: block;
+  max-width: 240px;
+  margin: 0 auto 14px;
+  border-radius: 8px;
+  filter: grayscale(1);
+  transition: filter 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
+}
+.caption {
+  font-size: 24px;
+  font-weight: 700;
+  font-style: italic;
+  background: linear-gradient(90deg, #facc15, #f59e0b, #fef08a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.btn-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.fx-btn {
+  border: 1px solid #374151;
+  background: #232b30;
+  color: #e5e7eb;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.fx-btn:hover {
+  background: #2e383f;
+}
+.fx-btn.active {
+  background: #0d6efd;
+  border-color: #0d6efd;
+  color: #ffffff;
+  font-weight: 600;
+}

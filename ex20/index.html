@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 20 — Hiệu ứng ảnh với CSS Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="svg-wave">
+        <feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <main class="stage">
+    <div class="photo-card">
+      <img id="rose-img" src="images/hoahong.gif" alt="Hoa hồng">
+      <div class="caption">Special For You</div>
+    </div>
+
+    <div class="btn-bar" id="effect-buttons">
+      <button type="button" class="fx-btn active" data-fx="gray">Gray</button>
+      <button type="button" class="fx-btn" data-fx="xray">Xray</button>
+      <button type="button" class="fx-btn" data-fx="invert">Invert</button>
+      <button type="button" class="fx-btn" data-fx="fliph">FlipH</button>
+      <button type="button" class="fx-btn" data-fx="flipv">FlipV</button>
+      <button type="button" class="fx-btn" data-fx="glow">Glow</button>
+      <button type="button" class="fx-btn" data-fx="shadow">Shadow</button>
+      <button type="button" class="fx-btn" data-fx="boldshadow">Bold Shadow</button>
+      <button type="button" class="fx-btn" data-fx="dropshadow">DropShadow</button>
+      <button type="button" class="fx-btn" data-fx="blur">Blur</button>
+      <button type="button" class="fx-btn" data-fx="wave">Wave</button>
+      <button type="button" class="fx-btn" data-fx="mask">Mask</button>
+      <button type="button" class="fx-btn" data-fx="alpha">Alpha</button>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

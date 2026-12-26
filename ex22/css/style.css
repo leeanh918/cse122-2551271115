@@ -1,0 +1,87 @@
+:root {
+  --nen: #f1f5f9;
+  --chu: #0f172a;
+  --the: #ffffff;
+  --vien: #cbd5e1;
+  --nhan: #2563eb;
+  --nut-nen: #cbd5e1;
+}
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+  --nut-nen: #2563eb;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 36px 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--nen);
+  color: var(--chu);
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+.theme-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.top-bar h1 {
+  margin: 0;
+  font-size: 24px;
+  color: var(--chu);
+}
+.toggle-btn {
+  width: 54px;
+  height: 28px;
+  border-radius: 999px;
+  border: none;
+  background: var(--nut-nen);
+  padding: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+.toggle-btn .knob {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ffffff;
+  transform: translateX(0);
+  transition: transform 0.3s ease;
+}
+body.toi .toggle-btn .knob {
+  transform: translateX(26px);
+}
+.info-card {
+  background: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+.info-card h2 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  color: var(--nhan);
+}
+.info-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.status-note {
+  margin-top: 16px;
+  font-size: 13px;
+  opacity: 0.85;
+}
