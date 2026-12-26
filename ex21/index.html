@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài 21 – Bố cục trang 4 vùng | Hệ thống bài tập Lập trình Web</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-grid">
+    <!-- VÙNG 1: BANNER TRÊN CÙNG -->
+    <header class="banner">
+      <img class="banner-logo" src="images/logo.gif" alt="Logo Trung Tâm Tin học">
+      <div class="banner-text">
+        <h1>Hệ thống bài tập Lập trình Web</h1>
+        <p>Bài 21 — Bố cục trang 4 vùng bằng CSS Grid &amp; Flexbox</p>
+      </div>
+    </header>
+
+    <!-- VÙNG 2: MENU DỌC BÊN TRÁI (200px) -->
+    <nav class="sidebar" aria-label="Menu danh mục bài tập">
+      <div class="sidebar-title">Danh mục bài học</div>
+      <ul>
+        <li><button type="button" class="active" data-topic="html">Ngôn ngữ HTML</button></li>
+        <li><button type="button" data-topic="js">Ngôn ngữ JavaScript</button></li>
+        <li><button type="button" data-topic="jsobj">Các đối tượng trong JavaScript</button></li>
+        <li><button type="button" data-topic="css">CSS và bố cục hiện đại</button></li>
+      </ul>
+    </nav>
+
+    <!-- VÙNG 3: NỘI DUNG CHÍNH Ở GIỮA -->
+    <main class="content">
+      <div class="submenu-box" role="tablist" aria-label="Menu con xử lý chuỗi">
+        <button type="button" class="submenu-btn" data-tool="reverse">• Đảo chuỗi</button>
+        <button type="button" class="submenu-btn" data-tool="analyze">• Phân tích chuỗi</button>
+        <button type="button" class="submenu-btn" data-tool="replace">• Tìm và thay thế</button>
+      </div>
+
+      <div class="content-body" id="contentBody">
+        <p class="content-intro">Thiết kế trang web có nội dung như sau:</p>
+        <div class="welcome-card">
+          <h2>Trung Tâm Tin học – ĐH KHTN</h2>
+          <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- VÙNG 4: CỘT QUẢNG CÁO BÊN PHẢI (160px) -->
+    <aside class="ads" aria-label="Quảng cáo">
+      <div class="ad-card">
+        <img src="images/quang-cao-1.gif" alt="Quảng cáo Tưng bừng cảm hứng">
+        <span class="ad-label">Quảng cáo</span>
+      </div>
+      <div class="ad-card">
+        <img src="images/quang-cao-2.gif" alt="Quảng cáo Hành Trình mobile">
+        <span class="ad-label">Quảng cáo</span>
+      </div>
+    </aside>
+  </div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
